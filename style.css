@@ -480,6 +480,13 @@ button { font-family: inherit; }
     grid-template-columns: repeat(4, 1fr);
     gap: 18px;
 }
+/* ensure video section titles start at left edge */
+.videos-top h2,
+.videos-bottom h2 {
+    text-align: left;
+    width: 100%;
+}
+
 .video-card {
     position: relative;
     border-radius: 14px;
@@ -706,7 +713,7 @@ button { font-family: inherit; }
 .popular-text .pill-btn { margin-top: 12px; }
 
 /* FAQ */
-.faq { padding: 56px 0 72px; background: #fff; }
+.faq { padding: 56px 0 72px; background: #f5f6f8; }
 .faq-list{ margin-top: 22px; display: grid; gap: 14px; }
 .faq-item{
     border: 1px solid rgba(17, 17, 17, 0.08);
