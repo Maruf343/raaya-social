@@ -123,7 +123,7 @@ button { font-family: inherit; }
 .pill-btn--solid {
     background: linear-gradient(90deg, var(--purple) 0%, var(--purple-2) 100%);
     color: #fff;
-    margin: 0 auto;
+    margin: 0px;
     box-shadow: 0 10px 24px rgba(124, 58, 237, 0.22);
 }
 .pill-btn--solid:hover { filter: saturate(1.1); transform: translateY(-1px); }
@@ -137,7 +137,7 @@ button { font-family: inherit; }
 /* Hero */
 .hero {
     padding: 34px 0 38px;
-    background:#E6E6E6;
+    background:#F5F5F5;
 }
 .hero-grid {
     display: grid;
@@ -174,7 +174,12 @@ button { font-family: inherit; }
     font-size: 14px;
     line-height: 1.8;
 }
-.hero-cta { margin-top: 18px; display: flex; gap: 14px; flex-wrap: wrap; }
+.hero-cta { 
+    margin-top: 18px; 
+    display: flex; gap: 
+    14px; flex-wrap: wrap; 
+    flex-direction: row;
+}
 
 .hero-right {
     display: grid;
@@ -272,12 +277,47 @@ button { font-family: inherit; }
     justify-content: space-between;
     gap: 22px;
 }
-.strip-left { display: flex; align-items: center; gap: 10px; }
+.strip-left { 
+    display: flex; 
+    flex-direction: column;
+    align-items: start; 
+    gap: 10px; 
+}
 .strip-big { font-weight: 800; font-size: 22px; }
 .strip-sub { font-size: 12px; color: rgba(17, 17, 17, 0.55); max-width: 190px; }
-.strip-divider { width: 1px; height: 30px; background: rgba(17, 17, 17, 0.14); }
+.icon-title{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgba(0, 0, 0, 1)
+}
+.strip-divider { 
+    width: 1px; 
+    height: 30px; 
+    background: rgba(17, 17, 17, 0.14); 
+}
 .strip-logos { display: flex; align-items: center; justify-content: flex-end; gap: 16px; flex-wrap: wrap; }
-.logo-pill { font-size: 12px; font-weight: 600; color: rgba(17, 17, 17, 0.62); }
+.logo-pill { 
+    display: flex; 
+    align-items: center; 
+    gap: 6px;
+    width: 116.04px;
+    height: 29.05px;
+    position: relative;
+    top: 12.28px;
+    left: 50.67px;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(17, 17, 17, 0.62);
+}
+.logo-icon {
+     display: flex; 
+     align-items: center; 
+     justify-content: center; 
+     width: 18px; height: 18px; 
+     font-size: 14px; 
+}
 
 /* Services */
 .services { padding: 56px 0 64px; background: #F5F5F5; }
